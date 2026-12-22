@@ -1,0 +1,17 @@
+Package: mjsmonitor-enterprise
+Version: 2.1.0
+Architecture: all
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 4963
+Depends: python3 (>= 3.10), python3-venv, systemd, openssl, tar
+Filename: ./mjsmonitor-enterprise_2.1.0_all.deb
+Size: 4564702
+MD5sum: 13052e830dc3ee30cf92dd5ae8f667d5
+SHA1: 7fcbfa5e3d33f2d7b06444468dc5d4c75b1161f5
+SHA256: 7132b031848fd89059cbedbf0fbf552db12b16f32b661f2563d394dc8d90d79d
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsmonitor-enterprise/
+Description: Monitor servers, services and networks with lightweight agents, from a web console
+ MJSMonitor Enterprise watches computers, virtual machines, services and websites with lightweight agents, shows live resource use on a dashboard and map, and alerts you. It runs as a service and is managed from a web page. Installing this package runs the same installer as the download from https://mjsapps.net/mjsmonitor-enterprise/ (it needs internet access for Python packages the first time).
+

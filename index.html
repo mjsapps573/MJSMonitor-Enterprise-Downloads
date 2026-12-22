@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8"><title>MJSMonitor Enterprise package repositories</title>
+<h1>MJSMonitor Enterprise package repositories</h1>
+<h2>dnf (RHEL, AlmaLinux, Rocky, Fedora)</h2>
+<ul><li>mjsmonitor-enterprise-2.1.0-1.noarch.rpm</li></ul>
+<pre>sudo rpm --import https://mjsapps573.github.io/MJSMonitor-Enterprise-Downloads/RPM-GPG-KEY-mjsmonitor-enterprise
+sudo curl -o /etc/yum.repos.d/mjsmonitor-enterprise.repo https://mjsapps573.github.io/MJSMonitor-Enterprise-Downloads/mjsmonitor-enterprise.repo
+sudo dnf install mjsmonitor-enterprise</pre>
+<h2>apt (Ubuntu, Debian)</h2>
+<ul><li>mjsmonitor-enterprise_2.1.0_all.deb</li></ul>
+<pre>sudo curl -o /usr/share/keyrings/mjsmonitor-enterprise-archive-keyring.gpg https://mjsapps573.github.io/MJSMonitor-Enterprise-Downloads/mjsmonitor-enterprise-archive-keyring.gpg
+sudo curl -o /etc/apt/sources.list.d/mjsmonitor-enterprise.sources https://mjsapps573.github.io/MJSMonitor-Enterprise-Downloads/mjsmonitor-enterprise.sources
+sudo apt update &amp;&amp; sudo apt install mjsmonitor-enterprise</pre>
+<p>Other downloads and the user guide: <a href="https://mjsapps.net/mjsmonitor-enterprise/">mjsapps.net/mjsmonitor-enterprise</a></p>

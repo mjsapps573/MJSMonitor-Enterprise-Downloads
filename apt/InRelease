@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: MJSMonitor Enterprise
+Label: MJSMonitor Enterprise
+Date: Tue, 22 Dec 2026 10:16:37 UTC
+Architectures: all amd64 arm64
+Description: MJSMonitor Enterprise apt repository
+MD5Sum:
+ ea20a5a0e10577f7dd9ad2acca39da57 1004 Packages
+ 3bdb0e20c30d49af04d27bdad3ce95a1 599 Packages.gz
+SHA256:
+ 37c0f2bc40614f9b4e2d6afbeef72dcb0f30f2c408a666434e17ce53cb102dcd 1004 Packages
+ cdd2b3f22c4c89fc020a7ae4c0effdaf170e3a8281ec8d1d0c5913aa6bd2cf8c 599 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEESCE86g7BWepbgeXMY2+oiZv+bMgFAmsqTgUACgkQY2+oiZv+
+bMh4JQ//YQfbX8r0MzIZHwlLJBkgJmxsUVl2qAeQPeRYyEAhgX1kGKieZLa6Re71
+HadrXxQtnSRZSwpFydECwPBy5iO0uGHp/gez2TqVYDd15yQmL9g5H2oDzPBV6eoG
+IXcID8sgU+Q6IlRcNI7WFK61QrUoe9hrDDdT3XrqbbYz8Lw1hnwG359NZkk8C95Q
+QsF3DpJmXa6P9/PPzMwEmHePdF6IdX5aDGJTgc7ANNFNxx42ebhwuJ8M1sruDDw0
+9yNmPbC8Toq3FiDyXQrR4Wc0uJmz9YvI/ttaPKsngmggwtz/SKp7n3SQhyzsdX+J
+xKKafjkEfLG2JW6jh2mJNzwl1U3AcSZ19fhcTiVVvJoYnLSxP3Ew3qVpZlC5bjKs
+xwpM2VQnLKM1A3Zxic8ywjW5qU2fWnPRe9sp+JSDKDP6jcuMwiFLz0uLywAROYGN
+DHLrJJTelIdPEDgY/6OxZbcTmCfijDRaOeimGXUB1sVh/ygKVldEMISMhPLjMDSZ
+PlFWKK+2Jff7ITCznmsEV9ptjTLY8oQqvdTJQy6ndV16b82YBQk8A+XRRhtnqO1I
+XkQl60UB0DdVtxYs/bj4JP0lfzLmRgZQ3ue2MTA6TPimFq3RSupKPByCY6bazvAK
+yH0u+oO3tqoO2n+Ttu438lx55Mj1kJ7XVq8YGw3SEcaQtBZnmLU=
+=+opj
+-----END PGP SIGNATURE-----

@@ -1,0 +1,8 @@
+[mjsmonitor-enterprise]
+name=MJSMonitor Enterprise
+baseurl=https://mjsapps573.github.io/MJSMonitor-Enterprise-Downloads/rpm/
+enabled=1
+gpgcheck=1
+gpgkey=https://mjsapps573.github.io/MJSMonitor-Enterprise-Downloads/RPM-GPG-KEY-mjsmonitor-enterprise
+metadata_expire=6h
+skip_if_unavailable=1
