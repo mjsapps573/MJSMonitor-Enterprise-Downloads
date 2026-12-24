@@ -1,11 +1,11 @@
 Origin: MJSMonitor Enterprise
 Label: MJSMonitor Enterprise
-Date: Tue, 22 Dec 2026 10:16:37 UTC
+Date: Thu, 24 Dec 2026 19:49:34 UTC
 Architectures: all amd64 arm64
 Description: MJSMonitor Enterprise apt repository
 MD5Sum:
- ea20a5a0e10577f7dd9ad2acca39da57 1004 Packages
- 3bdb0e20c30d49af04d27bdad3ce95a1 599 Packages.gz
+ 847e56a8ccb47c61c26e3d4610c9e8ea 1006 Packages
+ d4212c7479d997dcb5aeac3ae060b5f3 602 Packages.gz
 SHA256:
- 37c0f2bc40614f9b4e2d6afbeef72dcb0f30f2c408a666434e17ce53cb102dcd 1004 Packages
- cdd2b3f22c4c89fc020a7ae4c0effdaf170e3a8281ec8d1d0c5913aa6bd2cf8c 599 Packages.gz
+ 0f1f0cf5ba6bc1fdd323fc0b87de0e9a05bfc071c3185e2f9e3a82dc3c51716d 1006 Packages
+ 7c4003a61184c35d2745892abad886205db7e0f982935cf989742bfc9bd05f99 602 Packages.gz

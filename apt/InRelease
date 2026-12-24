@@ -3,28 +3,28 @@ Hash: SHA512
 
 Origin: MJSMonitor Enterprise
 Label: MJSMonitor Enterprise
-Date: Tue, 22 Dec 2026 10:16:37 UTC
+Date: Thu, 24 Dec 2026 19:49:34 UTC
 Architectures: all amd64 arm64
 Description: MJSMonitor Enterprise apt repository
 MD5Sum:
- ea20a5a0e10577f7dd9ad2acca39da57 1004 Packages
- 3bdb0e20c30d49af04d27bdad3ce95a1 599 Packages.gz
+ 847e56a8ccb47c61c26e3d4610c9e8ea 1006 Packages
+ d4212c7479d997dcb5aeac3ae060b5f3 602 Packages.gz
 SHA256:
- 37c0f2bc40614f9b4e2d6afbeef72dcb0f30f2c408a666434e17ce53cb102dcd 1004 Packages
- cdd2b3f22c4c89fc020a7ae4c0effdaf170e3a8281ec8d1d0c5913aa6bd2cf8c 599 Packages.gz
+ 0f1f0cf5ba6bc1fdd323fc0b87de0e9a05bfc071c3185e2f9e3a82dc3c51716d 1006 Packages
+ 7c4003a61184c35d2745892abad886205db7e0f982935cf989742bfc9bd05f99 602 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEESCE86g7BWepbgeXMY2+oiZv+bMgFAmsqTgUACgkQY2+oiZv+
-bMh4JQ//YQfbX8r0MzIZHwlLJBkgJmxsUVl2qAeQPeRYyEAhgX1kGKieZLa6Re71
-HadrXxQtnSRZSwpFydECwPBy5iO0uGHp/gez2TqVYDd15yQmL9g5H2oDzPBV6eoG
-IXcID8sgU+Q6IlRcNI7WFK61QrUoe9hrDDdT3XrqbbYz8Lw1hnwG359NZkk8C95Q
-QsF3DpJmXa6P9/PPzMwEmHePdF6IdX5aDGJTgc7ANNFNxx42ebhwuJ8M1sruDDw0
-9yNmPbC8Toq3FiDyXQrR4Wc0uJmz9YvI/ttaPKsngmggwtz/SKp7n3SQhyzsdX+J
-xKKafjkEfLG2JW6jh2mJNzwl1U3AcSZ19fhcTiVVvJoYnLSxP3Ew3qVpZlC5bjKs
-xwpM2VQnLKM1A3Zxic8ywjW5qU2fWnPRe9sp+JSDKDP6jcuMwiFLz0uLywAROYGN
-DHLrJJTelIdPEDgY/6OxZbcTmCfijDRaOeimGXUB1sVh/ygKVldEMISMhPLjMDSZ
-PlFWKK+2Jff7ITCznmsEV9ptjTLY8oQqvdTJQy6ndV16b82YBQk8A+XRRhtnqO1I
-XkQl60UB0DdVtxYs/bj4JP0lfzLmRgZQ3ue2MTA6TPimFq3RSupKPByCY6bazvAK
-yH0u+oO3tqoO2n+Ttu438lx55Mj1kJ7XVq8YGw3SEcaQtBZnmLU=
-=+opj
+iQIzBAEBCgAdFiEESCE86g7BWepbgeXMY2+oiZv+bMgFAmstd04ACgkQY2+oiZv+
+bMgIyQ/+MnfQFUoq+UMgyDwXvjpLptAy3ujrBbNPe2kgXr9gfTnUM+moizdc//ln
+/OpJ9/7u16PVntzVdJy5hclnfO08B51R7tH2lnOm26Qv1VWzKFM/m3razW5h4vu6
+puBsgjiEQz/h88sLtcY+xVTHOo+ADtMG90EiAGLD/drtuSon+RT+b+yJoUA0VLci
+9uNPXLcduokGzRVwV3+gVxnoGoKyF21di7xCHcmXGHJjiJQ2/ffl/uJH+vLEt2yF
+mUUsUWej/gx7iTFcDOF8YaZyBth+s51i1O2W0XbtZJLSd90buHcyIcmmL7Dg7uiz
+4AKLbenSM8Xd9ZtUsfoWZ1xFJ2y7ceoXkIt5mKCklZznMRjwOcPrSwjhSNraugzT
+iY9sISieOinhQyCTZGKQ0olnYrU0Zy8P404IbQBUR1r5wUPEAMWoia2gUeH7E0wn
+jr0PioOyxfNCR7bk3kz98dqJWrzrvm5k95c5x0wWs1a1n0/aBvP4XqdEuWZYfWJ+
+bWJURGhwgAu0ce+qLP9w3ilbm4HJEtqqni0KikLC7vVagpT8pUo5cbYFkxohan5C
+HICTPzesBGevP2artMEDF+aC/ZFpr2Elzk6vBdwBaYGH5aQa6+aYKen4dClxJ2O6
+yN9dqeMFI9IY/tzhqUEO8kjVtKZi38dl5TWg/u38BusPTQa+QGU=
+=bb7P
 -----END PGP SIGNATURE-----

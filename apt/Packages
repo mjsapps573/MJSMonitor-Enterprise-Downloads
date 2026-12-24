@@ -1,14 +1,14 @@
 Package: mjsmonitor-enterprise
-Version: 2.1.0
+Version: 2.20.4
 Architecture: all
 Maintainer: MJS Applications <support@mjsapps.net>
-Installed-Size: 4963
+Installed-Size: 9784
 Depends: python3 (>= 3.10), python3-venv, systemd, openssl, tar
-Filename: ./mjsmonitor-enterprise_2.1.0_all.deb
-Size: 4564702
-MD5sum: 13052e830dc3ee30cf92dd5ae8f667d5
-SHA1: 7fcbfa5e3d33f2d7b06444468dc5d4c75b1161f5
-SHA256: 7132b031848fd89059cbedbf0fbf552db12b16f32b661f2563d394dc8d90d79d
+Filename: ./mjsmonitor-enterprise_2.20.4_all.deb
+Size: 9385354
+MD5sum: 7661c0f2c40616112d1b128e2a8c308d
+SHA1: 65fd2f45a00b06d6ecae846f846d7b813dacdfec
+SHA256: 1eb7fd64ed156bf09ef720eba114e8f2bbb2232077b25b412db34b014f812e5f
 Section: net
 Priority: optional
 Homepage: https://mjsapps.net/mjsmonitor-enterprise/
