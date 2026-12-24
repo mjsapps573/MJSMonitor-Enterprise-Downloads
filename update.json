@@ -1,0 +1,16 @@
+{
+  "version": "2.20.4",
+  "date": "2026-12-24",
+  "notes": [
+    "Reports, single sign-on, VMware, backup and restore, two-step sign-in",
+    "Search and filters, sortable live pages, updates from inside the console"
+  ],
+  "page": "https://mjsapps.net/mjsmonitor/",
+  "downloads": {
+    "linux-update": "https://github.com/mjsapps573/MJSMonitor-Enterprise-Downloads/releases/download/latest/MJSMonitor-Enterprise-linux.mjsupdate",
+    "macos-arm64-update": "https://github.com/mjsapps573/MJSMonitor-Enterprise-Downloads/releases/download/latest/MJSMonitor-Enterprise-macos-arm64.mjsupdate",
+    "macos-x86_64-update": "https://github.com/mjsapps573/MJSMonitor-Enterprise-Downloads/releases/download/latest/MJSMonitor-Enterprise-macos-x86_64.mjsupdate",
+    "windows-x64-update": "https://github.com/mjsapps573/MJSMonitor-Enterprise-Downloads/releases/download/latest/MJSMonitor-Enterprise-windows-x64.mjsupdate",
+    "windows-arm64-update": "https://github.com/mjsapps573/MJSMonitor-Enterprise-Downloads/releases/download/latest/MJSMonitor-Enterprise-windows-arm64.mjsupdate"
+  }
+}
